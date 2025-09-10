@@ -25,13 +25,5 @@ python main.py
 - Metrics in `results/metrics_summary.csv`
 - Plots (ROC, feature importance, EDA) in `results/`
 
-## Resume-ready project line
-> **Telecom Customer Churn Prediction** — Built an end-to-end ML pipeline (data cleaning, feature engineering, Logistic Regression / Random Forest / XGBoost) to predict customer churn using the Telco Customer Churn dataset; optimized preprocessing and evaluated performance using Precision, Recall, F1, and ROC-AUC. Implemented model saving and produced actionable business recommendations from feature importance.
 
-## What you can discuss in interviews
-- Data cleaning: handling `TotalCharges` as numeric, imputing missing values.
-- Feature engineering: converting "No internet service" to "No", tenure grouping, one-hot encoding.
-- Models: differences between Logistic Regression (linear), Random Forest (bagging, decision trees), XGBoost (gradient boosting).
-- Evaluation: why use F1-score and ROC-AUC for imbalanced classes rather than only accuracy.
-- Improvements: hyperparameter tuning (GridSearch/RandomizedSearch), calibration, resampling (SMOTE) for class imbalance, deployment using Flask/FastAPI.
 
